@@ -1,0 +1,24 @@
+{
+  "name": "polyomino-cut-solver",
+  "version": "1.0.0",
+  "description": "Fast, zero-dependency 25-bit bitmask exact-cover solver for 4x4 and 5x5 polyomino puzzles with 0–2 straight scissor cuts (Cut & Bin and Zero-Bin modes).",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/solver.test.mjs"
+  },
+  "keywords": [
+    "polyomino",
+    "exact-cover",
+    "bitmask",
+    "puzzle-solver",
+    "block-puzzle",
+    "block-puzzle-torture",
+    "tiling"
+  ],
+  "homepage": "https://blockpuzzle.pro/block-puzzle-torture/solver/",
+  "license": "MIT"
+}
